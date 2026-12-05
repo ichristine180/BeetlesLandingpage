@@ -1,0 +1,40 @@
+{
+  "rewrites": [
+    {
+      "source": "/privacy",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/privacy.html",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/terms",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/terms.html",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cookies",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cookies.html",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/childsaftey",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/childsaftey.html",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/child-safety",
+      "destination": "/index.html"
+    }
+  ]
+}

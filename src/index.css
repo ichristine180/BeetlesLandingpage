@@ -1,0 +1,208 @@
+:root {
+  /* Figma: Landing D tokens */
+  --bg: #fffdf8;
+  --ink: #1f1a12;
+  --text: #5c5446;
+  --subtle: #8e8676; /* large text only (3:1); small text uses --subtle-text */
+  --subtle-text: #706a5d; /* 4.5:1 on cream, white, butter and stone */
+  --coral-text: #c2412a; /* coral for small text on butter */
+  --honey: #f7c95c;
+  --butter: #fff1c4;
+  --stone: #efebe3;
+  --coral: #c8432b;
+  --sun: #fadb8a;
+  --line: #e2dcd0;
+  --line-soft: #e9e3d6;
+  --shadow-float: 0 14px 32px -6px rgb(92 69 15 / 12%);
+  --shadow-float-strong: 0 14px 32px -6px rgb(92 69 15 / 12%), 0 14px 32px -6px rgb(92 69 15 / 12%);
+
+  --font-display: 'Bricolage Grotesque Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-body: 'Geist Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  --page-pad: clamp(20px, 8.333vw, 120px);
+  --content: 1200px;
+  --gutter: 24px;
+  --section-top: clamp(72px, 8.333vw, 120px);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--ink);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 104px;
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  background: var(--bg);
+  overflow-x: clip;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+::selection {
+  background: var(--sun);
+  color: var(--ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Visually hidden text for screen readers. */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 1000;
+  padding: 12px 20px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: #fff;
+  font-weight: 600;
+  transform: translateY(-160%);
+  transition: transform 0.2s ease;
+}
+
+.skip-link:focus-visible,
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+main:focus {
+  outline: none;
+}
+
+/* Cookie consent (vanilla-cookieconsent) in the Beetles design system.
+   Every colour pair below meets WCAG AA contrast. */
+#cc-main {
+  --cc-font-family: var(--font-body);
+  --cc-modal-border-radius: 24px;
+  --cc-btn-border-radius: 999px;
+  --cc-modal-margin: 16px;
+  --cc-z-index: 2147483000;
+  --cc-bg: #fffdf8;
+  --cc-primary-color: var(--ink);
+  --cc-secondary-color: var(--text);
+  --cc-link-color: var(--ink);
+  --cc-btn-primary-bg: var(--ink);
+  --cc-btn-primary-color: #fff;
+  --cc-btn-primary-border-color: var(--ink);
+  --cc-btn-primary-hover-bg: #000;
+  --cc-btn-primary-hover-color: #fff;
+  --cc-btn-primary-hover-border-color: #000;
+  --cc-btn-secondary-bg: var(--stone);
+  --cc-btn-secondary-color: var(--ink);
+  --cc-btn-secondary-border-color: #706a5d;
+  --cc-btn-secondary-hover-bg: var(--butter);
+  --cc-btn-secondary-hover-color: var(--ink);
+  --cc-btn-secondary-hover-border-color: var(--ink);
+  --cc-separator-border-color: var(--line);
+  --cc-toggle-on-bg: var(--ink);
+  --cc-toggle-off-bg: #706a5d;
+  --cc-toggle-on-knob-bg: #fff;
+  --cc-toggle-off-knob-bg: #fff;
+  --cc-toggle-enabled-icon-color: var(--ink);
+  --cc-toggle-disabled-icon-color: #706a5d;
+  --cc-toggle-readonly-bg: #8e8676;
+  --cc-toggle-readonly-knob-bg: #fff;
+  --cc-toggle-readonly-knob-icon-color: #706a5d;
+  --cc-section-category-border: var(--line);
+  --cc-cookie-category-block-bg: var(--stone);
+  --cc-cookie-category-block-border: var(--line);
+  --cc-cookie-category-block-hover-bg: var(--butter);
+  --cc-cookie-category-block-hover-border: var(--line);
+  --cc-cookie-category-expanded-block-bg: #fff;
+  --cc-cookie-category-expanded-block-hover-bg: #fff;
+  --cc-overlay-bg: rgb(31 26 18 / 55%);
+  --cc-footer-bg: var(--stone);
+  --cc-footer-color: var(--text);
+  --cc-footer-border-color: var(--line);
+}
+
+#cc-main .cm__title,
+#cc-main .pm__title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+#cc-main .cm__desc a,
+#cc-main .pm__section-desc a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Comfortable touch targets for every control in the banner and preferences. */
+#cc-main .cm__btn,
+#cc-main .pm__btn {
+  min-height: 44px;
+  font-weight: 600;
+}
+
+#cc-main button:focus-visible,
+#cc-main a:focus-visible,
+#cc-main input:focus-visible + .toggle__icon {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #cc-main {
+    --cc-modal-transition-duration: 0.01ms;
+  }
+}
