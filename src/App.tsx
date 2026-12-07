@@ -15,6 +15,7 @@ const routes: Record<string, LegalDoc> = {
   '/cookies': 'cookies',
   '/childsaftey': 'child-safety',
   '/child-safety': 'child-safety',
+  '/support': 'support',
 }
 
 function resolveRoute(pathname: string): LegalDoc | null {

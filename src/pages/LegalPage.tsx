@@ -8,8 +8,9 @@ import { AnimatedHeading, Stagger } from '../components/motion'
 import { fadeUp } from '../lib/motion'
 import { legalLinks } from '../lib/links'
 import { ChildSafetyContent } from './ChildSafetyContent'
+import { SupportContent } from './SupportContent'
 
-export type LegalDoc = 'privacy' | 'terms' | 'cookies' | 'child-safety'
+export type LegalDoc = 'privacy' | 'terms' | 'cookies' | 'child-safety' | 'support'
 
 const docs: Record<LegalDoc, { title: string; path: string; intro: string; html?: string; content?: ReactNode }> = {
   privacy: {
@@ -35,6 +36,12 @@ const docs: Record<LegalDoc, { title: string; path: string; intro: string; html?
     path: '/childsaftey',
     intro: 'Our zero tolerance approach to protecting minors on Beetles.',
     content: <ChildSafetyContent />,
+  },
+  support: {
+    title: 'Support',
+    path: '/support',
+    intro: 'Questions, feedback or problems with the app? Get in touch and we will help.',
+    content: <SupportContent />,
   },
 }
 

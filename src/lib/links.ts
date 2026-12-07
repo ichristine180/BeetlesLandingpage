@@ -1,10 +1,14 @@
 export const APP_STORE_URL = 'https://apps.apple.com/ca/app/beetles-app/id6767211172'
 
+export const SUPPORT_EMAIL = 'chanjumwa@icloud.com'
+export const SUPPORT_ENDPOINT = 'https://us-central1-beetleapp-c66bb.cloudfunctions.net/supportRequest'
+
 export const legalLinks = [
   { href: '/privacy', label: 'Privacy' },
   { href: '/terms', label: 'Terms' },
   { href: '/cookies', label: 'Cookies' },
   { href: '/childsaftey', label: 'Child Safety' },
+  { href: '/support', label: 'Support' },
 ]
 
 export const productLinks = [

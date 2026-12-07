@@ -2299,3 +2299,82 @@ a.btn:active {
     width: 140px;
   }
 }
+
+/* ---------- Support form ---------- */
+
+.support-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 8px;
+  padding: clamp(20px, 3vw, 32px);
+  border-radius: 24px;
+  background: #fff;
+  border: 1px solid var(--line-soft);
+}
+
+.support-form__field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.support-form__field input,
+.support-form__field select,
+.support-form__field textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--bg);
+  font: inherit;
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--ink);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.support-form__field textarea {
+  resize: vertical;
+  min-height: 140px;
+}
+
+.support-form__field input:focus,
+.support-form__field select:focus,
+.support-form__field textarea:focus {
+  outline: none;
+  border-color: var(--ink);
+  box-shadow: 0 0 0 3px var(--butter);
+}
+
+.support-form__submit {
+  align-self: flex-start;
+  border: 0;
+  cursor: pointer;
+}
+
+.support-form__submit.btn-ink:hover:not(:disabled) {
+  background: #000;
+}
+
+.legal__body .support-form__note {
+  margin: 0;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.support-form__trap {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.support-form__submit:disabled {
+  opacity: 0.6;
+  cursor: default;
+}

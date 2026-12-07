@@ -35,6 +35,14 @@
     {
       "source": "/child-safety",
       "destination": "/index.html"
+    },
+    {
+      "source": "/support",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/support.html",
+      "destination": "/index.html"
     }
   ]
 }
