@@ -9,8 +9,9 @@ import { fadeUp } from '../lib/motion'
 import { legalLinks } from '../lib/links'
 import { ChildSafetyContent } from './ChildSafetyContent'
 import { SupportContent } from './SupportContent'
+import { DeleteAccountContent } from './DeleteAccountContent'
 
-export type LegalDoc = 'privacy' | 'terms' | 'cookies' | 'child-safety' | 'support'
+export type LegalDoc = 'privacy' | 'terms' | 'cookies' | 'child-safety' | 'support' | 'delete-account'
 
 const docs: Record<LegalDoc, { title: string; path: string; intro: string; html?: string; content?: ReactNode }> = {
   privacy: {
@@ -42,6 +43,12 @@ const docs: Record<LegalDoc, { title: string; path: string; intro: string; html?
     path: '/support',
     intro: 'Questions, feedback or problems with the app? Get in touch and we will help.',
     content: <SupportContent />,
+  },
+  'delete-account': {
+    title: 'Delete your account',
+    path: '/delete-account',
+    intro: 'How to delete your Beetles account and data, in the app or from this page.',
+    content: <DeleteAccountContent />,
   },
 }
 

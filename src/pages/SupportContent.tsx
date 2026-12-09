@@ -118,12 +118,13 @@ export function SupportContent() {
       <h2>Frequently asked questions</h2>
       <h3>How do I delete my account?</h3>
       <p>
-        You can delete your account from the settings screen in the app. If you cannot access the app, contact us
-        using the form above and choose “Delete my account”.
+        In the app, go to Profile, then My account, then Delete account. If you cannot open the app, use the request
+        form on our <a href="/delete-account">Delete your account</a> page.
       </p>
       <h3>How do I cancel my subscription?</h3>
       <p>
-        Subscriptions bought through the App Store are managed by Apple. Open Settings on your iPhone, tap your name,
+        Subscriptions are managed by Apple or Google. On iPhone, open Settings, tap your name, then Subscriptions,
+        and select Beetles. On Android, open Google Play, tap your profile picture, then Payments &amp; subscriptions,
         then Subscriptions, and select Beetles.
       </p>
       <h3>How do I report someone?</h3>

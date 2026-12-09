@@ -43,6 +43,14 @@
     {
       "source": "/support.html",
       "destination": "/index.html"
+    },
+    {
+      "source": "/delete-account",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/delete-account.html",
+      "destination": "/index.html"
     }
   ]
 }
