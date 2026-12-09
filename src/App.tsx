@@ -13,8 +13,6 @@ const routes: Record<string, LegalDoc> = {
   '/privacy': 'privacy',
   '/terms': 'terms',
   '/cookies': 'cookies',
-  '/childsaftey': 'child-safety',
-  '/child-safety': 'child-safety',
   '/support': 'support',
   '/delete-account': 'delete-account',
 }

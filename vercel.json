@@ -25,18 +25,6 @@
       "destination": "/index.html"
     },
     {
-      "source": "/childsaftey",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/childsaftey.html",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/child-safety",
-      "destination": "/index.html"
-    },
-    {
       "source": "/support",
       "destination": "/index.html"
     },
@@ -51,6 +39,23 @@
     {
       "source": "/delete-account.html",
       "destination": "/index.html"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/childsaftey",
+      "destination": "/child-safety",
+      "permanent": true
+    },
+    {
+      "source": "/childsaftey.html",
+      "destination": "/child-safety",
+      "permanent": true
+    },
+    {
+      "source": "/child-safety.html",
+      "destination": "/child-safety",
+      "permanent": true
     }
   ]
 }

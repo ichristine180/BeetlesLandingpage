@@ -7,7 +7,7 @@ export const legalLinks = [
   { href: '/privacy', label: 'Privacy' },
   { href: '/terms', label: 'Terms' },
   { href: '/cookies', label: 'Cookies' },
-  { href: '/childsaftey', label: 'Child Safety' },
+  { href: '/child-safety', label: 'Child Safety' },
   { href: '/support', label: 'Support' },
   { href: '/delete-account', label: 'Delete account' },
 ]
